@@ -9,7 +9,7 @@
 
 ### Hakkımda
 
-**Founder** of Champer Games ,BLGMUN'26 **Head of IT** 
+**Founder** of Champer Games 
 
 
 
