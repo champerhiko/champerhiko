@@ -17,7 +17,7 @@
 
 ### Champer Games
 
-Champer Games, 2026 yılında kurulan Samsun merkezli bağımsız bir oyun stüdyosudur. Türk e-sporuna ve Türk oyun sektörüne katkı sağlamak amacıyla kurulmuş olup, geliştirdiği uygulamalar aracılığıyla kullanıcılarına ödüller dağıtmaktadır.
+Champer Games, 2026 yılında kurulan Samsun merkezli bağımsız bir oyun stüdyosudur. Türk esporuna ve Türk oyun sektörüne katkı sağlamak amacıyla kurulmuş olup, geliştirdiği uygulamalar aracılığıyla kullanıcılarına ödüller dağıtmaktadır.
 
 Instagram: [@champergames](https://instagram.com/champergames)
 Mail: info@champer.tr // sales@champer.tr
@@ -26,7 +26,7 @@ Mail: info@champer.tr // sales@champer.tr
 
 ### Projelerim
 
-**[Entry Wordle](https://entrywordle.com)** — E-spor temalı kelime oyunu
+**[Entry Wordle](https://entrywordle.com)**-E-spor temalı kelime oyunu
 VALORANT, CS2, League of Legends ve PUBG Mobile temalı kelimelerle Wordle deneyimi. Klasik ve Rekabetçi modlar, coin ekonomisi, liderlik tablosu ve daha fazlası.
 [entrywordle.com](https://entrywordle.com)
 
